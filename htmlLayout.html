@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="design.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"> <!-- to use different icons, website: font awesome -->
+</head>
+
+<body>
+    <div id="container">
+        <h1>Currency Converter</h1>
+
+        <form>
+            <!-- first field -->
+            <div id="amount">
+                <p>Enter Amount</p>
+                <input type="number" value="1">
+            </div>
+            
+            <!-- second field -->
+            <div id="dropdown"> 
+                <!-- 1st dropdown -->
+                <div id="from">
+                    <p>From</p>
+                    <div class="select-container">
+                        <img src="https://flagsapi.com/US/shiny/64.png">     <!-- flag api website -->
+                        <select name="from"> </select>
+                    </div>
+                </div>
+
+                <!-- icon from font awesome website -->
+                <i class="fa-solid fa-arrow-right-arrow-left"></i>
+
+                <!-- 2nd dropdown -->
+                <div id="to">
+                    <p>To</p>
+                    <div class="select-container">
+                        <img src="https://flagsapi.com/IN/shiny/64.png">
+                        <select name="to"> </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- third field -->
+            <div id="msg">1 USD = 92.37 INR</div>
+
+            <!-- fourth field -->
+            <button>Convert</button>
+        </form>
+    </div>
+
+
+    <script src="countryList.js"></script>
+    <script src="logic.js"></script>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ------------------------------------------------------------------------ -->
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="design.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"> 
+</head>
+
+<body>
+    <div id="container">
+        <h1>Currency Converter</h1>
+
+        <form>
+            <div id="amount">
+                <p>Enter Amount</p>
+                <input type="number" value="1">
+            </div>
+
+            <div id="dropdown">
+                <div id="from">
+                    <p>From</p>
+                    <div class="select-container">
+                        <img src="https://flagsapi.com/US/shiny/64.png"> 
+                        <select name="from"> </select>
+                    </div>
+                </div>
+                <i class="fa-solid fa-arrow-right-arrow-left"></i>
+                <div id="to">
+                    <p>To</p>
+                    <div class="select-container">
+                        <img src="https://flagsapi.com/IN/shiny/64.png">
+                        <select name="to"> </select>
+                    </div>
+                </div>
+            </div>
+
+            <div id="msg">1 USD = 92.37 INR</div>
+
+            <button>Convert</button>
+        </form>
+    </div>
+
+
+    <script src="countryList.js"></script>
+    <script src="logic.js"></script>
+</body>
+
+</html> -->
