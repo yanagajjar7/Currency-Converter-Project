@@ -1,4 +1,3 @@
-// aa list frontend mate 6 ke dropdown ma su dekhase
 const countryList = {
   AED: "United Arab Emirates Dirham",
   AFN: "Afghan Afghani",
@@ -162,7 +161,6 @@ const countryList = {
 
 
 //------------------------------------------------------
-// aa list api ma flag show karava mate 6, api ma currency na shorform joiae 6iae tena mate aa list
 const countryCodes = {
   AED: "AE",
   AFN: "AF",
