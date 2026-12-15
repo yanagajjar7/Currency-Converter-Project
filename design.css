@@ -56,7 +56,6 @@ p {
 }
 
 input[type="number"]::-webkit-outer-spin-button,
-/* input me number type ke right side ke selector ko hide karne ke liye */
 input[type="number"]::-webkit-inner-spin-button {
     -webkit-appearance: none;
     margin: 0;
